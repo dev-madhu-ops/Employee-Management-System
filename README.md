@@ -1,0 +1,5 @@
+Project : Employee Management System
+Version : 1.0
+Author : Madhu
+Environment : Development
+Status : Active
